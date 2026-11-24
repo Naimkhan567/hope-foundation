@@ -1,0 +1,512 @@
+# Bengali (Bangladesh) translation for Student Hope
+# Copyright (C) 2025 Student Hope Foundation
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Student Hope 1.0.0\n"
+"Report-Msgid-Bugs-To: dev@studenthope.org\n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: Student Hope Team <dev@studenthope.org>\n"
+"Language-Team: Bengali (Bangladesh)\n"
+"Language: bn_BD\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.4\n"
+"X-Domain: student-hope\n"
+
+# Navigation
+msgid "Skip to content"
+msgstr "মূল কন্টেন্টে যান"
+
+msgid "Main navigation"
+msgstr "প্রধান নেভিগেশন"
+
+msgid "Educate · Empower · Elevate"
+msgstr "শিক্ষা · ক্ষমতায়ন · উন্নয়ন"
+
+msgid "Home"
+msgstr "হোম"
+
+msgid "About"
+msgstr "পরিচিতি"
+
+msgid "Stories"
+msgstr "গল্প"
+
+msgid "Sponsor"
+msgstr "স্পনসর"
+
+msgid "Career"
+msgstr "ক্যারিয়ার"
+
+msgid "Contact"
+msgstr "যোগাযোগ"
+
+msgid "Donate"
+msgstr "দান করুন"
+
+msgid "More"
+msgstr "আরও"
+
+msgid "Switch language English / বাংলা"
+msgstr "ভাষা পরিবর্তন করুন ইংরেজি / বাংলা"
+
+# Hero
+msgid "Education for a brighter tomorrow"
+msgstr "আলোকিত আগামীর জন্য শিক্ষা"
+
+msgctxt "highlighted word"
+msgid "deserves"
+msgstr "অধিকার আছে"
+
+msgid "Every child %s a seat in class."
+msgstr "প্রতিটি শিশুর %s ক্লাসে একটি আসনের।"
+
+msgid "Together, we make sure underprivileged students get quality education, break the cycle of poverty, and dream bigger."
+msgstr "আমরা সবাই মিলে নিশ্চিত করি, সুবিধাবঞ্চিত শিক্ষার্থীরা মানসম্মত শিক্ষা পাক, দারিদ্র্যের চক্র ভাঙুক এবং বড় স্বপ্ন দেখুক।"
+
+msgid "Donate Now"
+msgstr "এখনই দান করুন"
+
+msgid "Sponsor a student"
+msgstr "একজন শিক্ষার্থীকে স্পনসর করুন"
+
+msgid "students supported"
+msgstr "জন শিক্ষার্থী সহায়তা পেয়েছে"
+
+msgid "Registered non-profit %s · Secure payments · Annual reports published"
+msgstr "নিবন্ধিত অলাভজনক সংস্থা %s · নিরাপদ পেমেন্ট · বার্ষিক প্রতিবেদন প্রকাশিত"
+
+# Stats
+msgid "Schools reached"
+msgstr "স্কুলে পৌঁছেছি"
+
+msgid "Students continue their education"
+msgstr "শিক্ষার্থী পড়াশোনা চালিয়ে যাচ্ছে"
+
+msgid "Funds utilized"
+msgstr "ব্যবহৃত তহবিল"
+
+msgid "Classes we sponsor"
+msgstr "যে শ্রেণিগুলো আমরা স্পনসর করি"
+
+# About
+msgid "About our foundation"
+msgstr "আমাদের ফাউন্ডেশন সম্পর্কে"
+
+msgid "Our mission is simple: education for all."
+msgstr "আমাদের লক্ষ্য সহজ: সবার জন্য শিক্ষা।"
+
+msgid "Vision"
+msgstr "ভিশন"
+
+msgid "Goals"
+msgstr "লক্ষ্যসমূহ"
+
+msgid "Values"
+msgstr "মূল্যবোধ"
+
+msgid "Read our story"
+msgstr "আমাদের গল্প পড়ুন"
+
+# Sections
+msgid "Beyond the classroom"
+msgstr "শ্রেণিকক্ষের বাইরেও"
+
+msgid "More ways we serve our community."
+msgstr "সমাজের জন্য আমাদের আরও কাজ।"
+
+msgid "Student stories"
+msgstr "শিক্ষার্থীদের গল্প"
+
+msgid "Real dreams. Real impact."
+msgstr "সত্যিকারের স্বপ্ন। সত্যিকারের প্রভাব।"
+
+msgid "Read more stories"
+msgstr "আরও গল্প পড়ুন"
+
+msgid "Sponsorship registration"
+msgstr "স্পনসরশিপ নিবন্ধন"
+
+msgid "Pick a class. Change a life."
+msgstr "একটি শ্রেণি বেছে নিন। একটি জীবন বদলে দিন।"
+
+msgid "Choose a class (1–10) and help a deserving student continue their education journey."
+msgstr "১–১০ শ্রেণির মধ্যে একটি বেছে নিন এবং একজন যোগ্য শিক্ষার্থীর পড়াশোনা চালিয়ে যেতে সাহায্য করুন।"
+
+msgid "Class"
+msgstr "শ্রেণি"
+
+msgid "Start registration"
+msgstr "নিবন্ধন শুরু করুন"
+
+msgid "Get involved"
+msgstr "যুক্ত হোন"
+
+msgid "Volunteer"
+msgstr "স্বেচ্ছাসেবক"
+
+msgid "Partner with us"
+msgstr "আমাদের সঙ্গী হোন"
+
+msgid "Financial transparency"
+msgstr "আর্থিক স্বচ্ছতা"
+
+msgid "Building trust through transparency."
+msgstr "স্বচ্ছতার মাধ্যমে আস্থা গড়া।"
+
+msgid "View annual reports"
+msgstr "বার্ষিক প্রতিবেদন দেখুন"
+
+msgid "More education. A brighter future."
+msgstr "আরও শিক্ষা। আরও উজ্জ্বল ভবিষ্যৎ।"
+
+msgid "Let’s build a %s together."
+msgstr "চলুন একসঙ্গে গড়ি %s।"
+
+msgid "brighter future"
+msgstr "একটি উজ্জ্বল ভবিষ্যৎ"
+
+msgid "Your support can help a child stay in school and achieve their dreams."
+msgstr "আপনার সহায়তা একটি শিশুকে স্কুলে থাকতে ও স্বপ্ন পূরণ করতে সাহায্য করতে পারে।"
+
+msgid "Donate now"
+msgstr "এখনই দান করুন"
+
+# Register
+msgid "Register a student for %s"
+msgstr "একজন শিক্ষার্থীকে %s জন্য নিবন্ধন করুন"
+
+msgid "sponsorship."
+msgstr "স্পনসরশিপের"
+
+msgid "Choose the student’s class (1–10) and tell us a little about them. Our team reviews every application and matches students with sponsors."
+msgstr "শিক্ষার্থীর শ্রেণি (১–১০) বেছে নিন এবং তার সম্পর্কে একটু জানান। আমাদের দল প্রতিটি আবেদন যাচাই করে শিক্ষার্থীদের স্পনসরের সঙ্গে মিলিয়ে দেয়।"
+
+msgid "Step %1$s of %2$s"
+msgstr "ধাপ %1$s / %2$s"
+
+msgid "1. Choose a class"
+msgstr "১. শ্রেণি বেছে নিন"
+
+msgid "2. About the student"
+msgstr "২. শিক্ষার্থী সম্পর্কে"
+
+msgid "3. Guardian & contact"
+msgstr "৩. অভিভাবক ও যোগাযোগ"
+
+msgid "4. Photo & documents"
+msgstr "৪. ছবি ও কাগজপত্র"
+
+msgid "5. Registration fee"
+msgstr "৫. নিবন্ধন ফি"
+
+msgid "Full name"
+msgstr "পুরো নাম"
+
+msgid "Date of birth"
+msgstr "জন্ম তারিখ"
+
+msgid "Gender"
+msgstr "লিঙ্গ"
+
+msgid "School name"
+msgstr "স্কুলের নাম"
+
+msgid "Why does this student need support?"
+msgstr "এই শিক্ষার্থীর কেন সহায়তা দরকার?"
+
+msgid "Guardian’s name"
+msgstr "অভিভাবকের নাম"
+
+msgid "Relationship"
+msgstr "সম্পর্ক"
+
+msgid "Phone number"
+msgstr "ফোন নম্বর"
+
+msgid "Email (optional)"
+msgstr "ইমেইল (ঐচ্ছিক)"
+
+msgid "Address / district"
+msgstr "ঠিকানা / জেলা"
+
+msgid "Student photo"
+msgstr "শিক্ষার্থীর ছবি"
+
+msgid "Latest report card or school ID"
+msgstr "সর্বশেষ রিপোর্ট কার্ড বা স্কুল আইডি"
+
+msgid "Registration fee"
+msgstr "নিবন্ধন ফি"
+
+msgid "One-time payment, required to complete registration"
+msgstr "একবারের পেমেন্ট, নিবন্ধন সম্পন্ন করতে আবশ্যক"
+
+msgid "BDT"
+msgstr "টাকা"
+
+msgid "Payment method"
+msgstr "পেমেন্ট পদ্ধতি"
+
+msgid "Card"
+msgstr "কার্ড"
+
+msgid "Bank transfer"
+msgstr "ব্যাংক ট্রান্সফার"
+
+msgid "Your mobile wallet number"
+msgstr "আপনার মোবাইল ওয়ালেট নম্বর"
+
+msgid "Transaction ID"
+msgstr "ট্রানজ্যাকশন আইডি"
+
+msgid "Secure payment."
+msgstr "নিরাপদ পেমেন্ট।"
+
+msgid "I confirm the information is true and I am the student’s guardian or authorized representative."
+msgstr "আমি নিশ্চিত করছি তথ্য সত্য এবং আমি শিক্ষার্থীর অভিভাবক বা অনুমোদিত প্রতিনিধি।"
+
+msgid "Back"
+msgstr "আগের"
+
+msgid "Next"
+msgstr "পরবর্তী"
+
+msgid "Pay & complete registration"
+msgstr "পেমেন্ট করে নিবন্ধন সম্পন্ন করুন"
+
+msgid "What happens next"
+msgstr "এরপর কী হবে"
+
+msgid "Fee paid, application review"
+msgstr "ফি পরিশোধ ও আবেদন যাচাই"
+
+msgid "Sponsor match"
+msgstr "স্পনসর নির্ধারণ"
+
+msgid "Confirmation"
+msgstr "নিশ্চিতকরণ"
+
+msgid "Who can register"
+msgstr "কারা নিবন্ধন করতে পারবে"
+
+# Donate
+msgid "Give a child a %s"
+msgstr "একটি শিশুকে দিন %s"
+
+msgid "seat in class."
+msgstr "ক্লাসে একটি আসন"
+
+msgid "Every gift helps a student stay in school. Choose an amount, pick how you’d like to pay, and we’ll send you a receipt."
+msgstr "প্রতিটি দান একজন শিক্ষার্থীকে স্কুলে থাকতে সাহায্য করে। পরিমাণ বেছে নিন, কীভাবে পরিশোধ করবেন ঠিক করুন, আমরা আপনাকে রসিদ পাঠাব।"
+
+msgid "1. Your gift"
+msgstr "১. আপনার দান"
+
+msgid "Amount (BDT)"
+msgstr "পরিমাণ (টাকা)"
+
+msgid "One-time"
+msgstr "একবার"
+
+msgid "Monthly"
+msgstr "মাসিক"
+
+msgid "2. Payment method"
+msgstr "২. পেমেন্ট পদ্ধতি"
+
+msgid "3. Your details"
+msgstr "৩. আপনার তথ্য"
+
+msgid "Email"
+msgstr "ইমেইল"
+
+msgid "Phone"
+msgstr "ফোন"
+
+msgid "Make my gift anonymous"
+msgstr "আমার দান বেনামে রাখুন"
+
+msgid "Give now"
+msgstr "এখনই দান করুন"
+
+msgid "You’ll get a receipt by SMS or email. Card and bank payments open on our payment partner’s secure page."
+msgstr "আপনি এসএমএস বা ইমেইলে রসিদ পাবেন। কার্ড ও ব্যাংক পেমেন্ট আমাদের পেমেন্ট পার্টনারের নিরাপদ পেজে খুলবে।"
+
+msgid "Where your money goes"
+msgstr "আপনার টাকা কোথায় যায়"
+
+msgid "Give with confidence"
+msgstr "নিশ্চিন্তে দান করুন"
+
+msgid "Donation questions"
+msgstr "দান নিয়ে প্রশ্ন"
+
+# Contact
+msgid "Let’s %s"
+msgstr "চলুন %s"
+
+msgid "talk."
+msgstr "কথা বলি"
+
+msgid "Questions about sponsorship, volunteering, partnerships or our reports? Send us a message and we’ll get back to you."
+msgstr "স্পনসরশিপ, স্বেচ্ছাসেবা, অংশীদারিত্ব বা আমাদের প্রতিবেদন নিয়ে প্রশ্ন আছে? আমাদের বার্তা পাঠান, আমরা উত্তর দেব।"
+
+msgid "Send a message"
+msgstr "বার্তা পাঠান"
+
+msgid "Phone (optional)"
+msgstr "ফোন (ঐচ্ছিক)"
+
+msgid "Topic"
+msgstr "বিষয়"
+
+msgid "Message"
+msgstr "বার্তা"
+
+msgid "Send message"
+msgstr "বার্তা পাঠান"
+
+msgid "Office hours"
+msgstr "অফিস সময়"
+
+msgid "Quick answers."
+msgstr "দ্রুত উত্তর।"
+
+msgid "Can’t find what you need? Use the form above."
+msgstr "যা খুঁজছেন পাননি? উপরের ফর্ম ব্যবহার করুন।"
+
+# Career
+msgid "Build a career that %s"
+msgstr "গড়ুন এমন ক্যারিয়ার, যা %s"
+
+msgid "builds futures."
+msgstr "ভবিষ্যৎ গড়ে"
+
+msgid "See open roles"
+msgstr "খালি পদ দেখুন"
+
+msgid "Apply now"
+msgstr "এখনই আবেদন করুন"
+
+msgid "Why join us"
+msgstr "কেন আমাদের সঙ্গে যোগ দেবেন"
+
+msgid "Work that matters."
+msgstr "অর্থপূর্ণ কাজ।"
+
+msgid "Open roles"
+msgstr "খালি পদ"
+
+msgid "Find your place."
+msgstr "নিজের জায়গা খুঁজুন।"
+
+msgid "Volunteer mentor"
+msgstr "স্বেচ্ছাসেবী মেন্টর"
+
+msgid "Offer to mentor"
+msgstr "মেন্টর হতে চাই"
+
+msgid "How hiring works"
+msgstr "নিয়োগ যেভাবে কাজ করে"
+
+msgid "Simple, fair steps."
+msgstr "সহজ ও ন্যায্য ধাপ।"
+
+msgid "CV / resume"
+msgstr "সিভি / জীবনবৃত্তান্ত"
+
+msgid "Why do you want to join us?"
+msgstr "আপনি কেন আমাদের সঙ্গে যোগ দিতে চান?"
+
+msgid "Submit application"
+msgstr "আবেদন জমা দিন"
+
+# Reports
+msgid "Open books, %s"
+msgstr "সবসময় %s"
+
+msgid "always."
+msgstr "স্বচ্ছ হিসাব"
+
+msgid "We publish annual reports so every taka and dollar is accountable."
+msgstr "আমরা বার্ষিক প্রতিবেদন প্রকাশ করি, যাতে প্রতিটি টাকা ও ডলারের হিসাব থাকে।"
+
+msgid "Download our reports"
+msgstr "আমাদের প্রতিবেদন ডাউনলোড করুন"
+
+msgid "Download"
+msgstr "ডাউনলোড"
+
+msgid "Audit & compliance"
+msgstr "নিরীক্ষা ও নিয়মানুবর্তিতা"
+
+msgid "Questions about our finances?"
+msgstr "আমাদের আর্থিক বিষয়ে প্রশ্ন?"
+
+# Thanks
+msgid "Registration received"
+msgstr "নিবন্ধন গৃহীত"
+
+msgid "Donation received"
+msgstr "দান গৃহীত"
+
+msgid "Application received"
+msgstr "আবেদন গৃহীত"
+
+msgid "Message sent"
+msgstr "বার্তা পাঠানো হয়েছে"
+
+msgid "Reference: %s"
+msgstr "রেফারেন্স: %s"
+
+msgid "Back to home"
+msgstr "হোমে ফিরুন"
+
+# Footer
+msgid "Quick links"
+msgstr "দ্রুত লিংক"
+
+msgid "Annual reports"
+msgstr "বার্ষিক প্রতিবেদন"
+
+msgid "Volunteer & careers"
+msgstr "স্বেচ্ছাসেবা ও ক্যারিয়ার"
+
+msgid "© %d Student Hope Foundation. All rights reserved."
+msgstr "© %d স্টুডেন্ট হোপ ফাউন্ডেশন। সর্বস্বত্ব সংরক্ষিত।"
+
+msgid "Privacy Policy"
+msgstr "গোপনীয়তা নীতি"
+
+msgid "Terms & Conditions"
+msgstr "শর্তাবলি"
+
+# System
+msgid "Missing required field: %s"
+msgstr "আবশ্যক ক্ষেত্র অনুপস্থিত: %s"
+
+msgid "Please enter a valid Bangladeshi phone number."
+msgstr "অনুগ্রহ করে একটি বৈধ বাংলাদেশি ফোন নম্বর দিন।"
+
+msgid "Could not save student."
+msgstr "শিক্ষার্থী সংরক্ষণ করা যায়নি।"
+
+msgid "Please fill in your name, email and message."
+msgstr "অনুগ্রহ করে আপনার নাম, ইমেইল ও বার্তা পূরণ করুন।"
+
+msgid "Please enter a valid email address."
+msgstr "অনুগ্রহ করে একটি বৈধ ইমেইল ঠিকানা দিন।"
+
+msgid "Minimum donation is 10 BDT."
+msgstr "সর্বনিম্ন দান ১০ টাকা।"
+
+msgid "Too many attempts. Please try again in a minute."
+msgstr "অনেকবার চেষ্টা করা হয়েছে। এক মিনিট পরে আবার চেষ্টা করুন।"
+
+msgid "Submission blocked."
+msgstr "জমা দেওয়া বন্ধ করা হয়েছে।"

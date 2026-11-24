@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" role="img" aria-label="Student Hope">
+  <title>Student Hope</title>
+  <!-- H mark -->
+  <path d="M28 6 C40 6 50 16 50 28 C50 40 40 50 28 50 C16 50 6 40 6 28 L6 14 C6 14 6 6 12 6 Z" fill="#ffb703" stroke="#2a1f3d" stroke-width="1"/>
+  <text x="28" y="36" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="22" fill="#2a1f3d">H</text>
+  <!-- Wordmark -->
+  <text x="64" y="26" font-family="Bricolage Grotesque, sans-serif" font-weight="700" font-size="20" fill="#2a1f3d">Student Hope</text>
+  <text x="64" y="42" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="9" letter-spacing="1.6" fill="#2a1f3d">EDUCATE · EMPOWER · ELEVATE</text>
+</svg>

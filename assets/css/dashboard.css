@@ -1,0 +1,168 @@
+/**
+ * Sponsor dashboard-specific styles.
+ *
+ * Only enqueued on page-slug `dashboard` (see inc/enqueue.php).
+ *
+ * @package StudentHope
+ */
+
+/* ===== Dashboard header ===== */
+
+.shf-dashboard .shf-dashboard-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 32px 0 24px;
+}
+
+.shf-dashboard .shf-dashboard-header h1 {
+    font-size: 42px;
+    line-height: 1.05;
+    margin: 14px 0 0;
+}
+
+/* ===== Stats tiles ===== */
+
+.shf-dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 24px 0 48px;
+}
+
+.shf-dashboard-stat {
+    background: var(--c-white);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-card);
+    padding: 24px;
+    box-shadow: var(--shadow-card);
+}
+
+.shf-dashboard-stat__label {
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
+    letter-spacing: var(--ls-tag);
+    text-transform: uppercase;
+    color: var(--c-ink-3);
+}
+
+.shf-dashboard-stat__value {
+    font-family: var(--font-display);
+    font-weight: var(--fw-bold);
+    font-size: 36px;
+    line-height: 1;
+    margin-top: 8px;
+    color: var(--c-ink);
+}
+
+.shf-dashboard-stat--amber {
+    background: var(--c-amber);
+}
+
+.shf-dashboard-stat--mint {
+    background: var(--c-mint);
+}
+
+/* ===== Student card grid ===== */
+
+.shf-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+/* ===== Donation history table ===== */
+
+.shf-dashboard table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 520px;
+}
+
+.shf-dashboard table thead tr {
+    background: var(--c-amber-soft);
+}
+
+.shf-dashboard table th {
+    padding: 12px;
+    text-align: left;
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-sm);
+}
+
+.shf-dashboard table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--c-border-lt);
+}
+
+.shf-dashboard table tr:last-child td {
+    border-bottom: 0;
+}
+
+/* ===== Empty state ===== */
+
+.shf-dashboard-empty {
+    background: var(--c-white);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-card);
+    padding: 32px;
+    box-shadow: var(--shadow-card);
+    text-align: center;
+}
+
+.shf-dashboard-empty p {
+    font-size: var(--fs-md);
+    margin: 0 0 20px;
+}
+
+/* ===== Status pill inside dashboard cards ===== */
+
+.shf-status-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: var(--radius-pill);
+    font-size: var(--fs-xs);
+    font-weight: var(--fw-bold);
+    text-transform: uppercase;
+    letter-spacing: var(--ls-tag);
+    margin-top: 8px;
+}
+
+.shf-status-pill--pending {
+    background: var(--c-amber-soft);
+    color: var(--c-rust-bright);
+}
+
+.shf-status-pill--active {
+    background: var(--c-mint);
+    color: var(--c-mint-btn);
+}
+
+.shf-status-pill--graduated {
+    background: var(--c-lav);
+    color: var(--c-lav-deep);
+}
+
+.shf-status-pill--matched {
+    background: var(--c-mint-2);
+    color: var(--c-mint-btn);
+}
+
+/* ===== Mobile ===== */
+
+@media (max-width: 860px) {
+    .shf-dashboard .shf-dashboard-header h1 {
+        font-size: 32px;
+    }
+
+    .shf-dashboard-stats {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    }
+
+    .shf-dashboard-stat__value {
+        font-size: 28px;
+    }
+}

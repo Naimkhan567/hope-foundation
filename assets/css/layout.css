@@ -1,0 +1,260 @@
+/**
+ * Page layout: containers, grids, section spacing.
+ *
+ * @package StudentHope
+ */
+
+/* ===== Wrap container ===== */
+
+.wrap {
+    max-width: var(--wrap-max);
+    margin: 0 auto;
+    padding: 0 var(--wrap-pad);
+    width: 100%;
+}
+
+.shf-main {
+    display: block;
+}
+
+.shf-header {
+    border-bottom: 1px solid var(--c-border-lt);
+    position: relative;
+    z-index: var(--z-header);
+}
+
+/* ===== Two-column split ===== */
+
+.two {
+    display: grid;
+    gap: 48px;
+    align-items: start;
+}
+
+/* ===== Section spacing helpers ===== */
+
+.shf-section {
+    padding: 88px 0;
+}
+
+.shf-section--sm {
+    padding: 56px 0;
+}
+
+.shf-section--lg {
+    padding: 120px 0;
+}
+
+/* ===== Dark gradient band ===== */
+
+.shf-dark-band {
+    background: var(--grad-dark);
+    color: var(--c-white-soft);
+    padding: 34px 0;
+}
+
+.shf-dark-band h1,
+.shf-dark-band h2,
+.shf-dark-band h3,
+.shf-dark-band b {
+    color: var(--c-white-soft);
+}
+
+/* ===== Amber soft band ===== */
+
+.shf-amber-band {
+    background: var(--c-amber-soft);
+    padding: 72px 0;
+}
+
+/* ===== 4-column grid ===== */
+
+.g4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+/* ===== 3-column grid ===== */
+
+.g3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+/* ===== 2-column grid ===== */
+
+.g2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+/* ===== Auto-fit card grid ===== */
+
+.gauto {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+/* ===== Stats strip ===== */
+
+.st {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.st .sf {
+    font-size: 40px;
+    font-weight: var(--fw-bold);
+    color: var(--c-amber);
+    line-height: 1;
+}
+
+/* ===== Two-column layout used by .lay pages ===== */
+
+.lay {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 36px;
+    align-items: start;
+}
+
+.lay--register {
+    grid-template-columns: 1.6fr 1fr;
+    gap: 40px;
+}
+
+/* ===== Responsive breakpoints ===== */
+
+@media (max-width: 1100px) {
+    .g4 { gap: 20px; }
+    .g3 { gap: 20px; }
+}
+
+@media (max-width: 860px) {
+    .wrap {
+        padding: 0 var(--wrap-pad-sm);
+    }
+
+    .two,
+    .lay,
+    .lay--register {
+        grid-template-columns: 1fr !important;
+        gap: 32px !important;
+    }
+
+    .g4,
+    .g3,
+    .g2 {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .st {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .st .sf {
+        font-size: 34px;
+    }
+
+    h1 {
+        font-size: 42px !important;
+    }
+
+    h2 {
+        font-size: 34px !important;
+    }
+}
+
+@media (max-width: 520px) {
+    .g4,
+    .g3,
+    .g2 {
+        grid-template-columns: 1fr;
+    }
+
+    .st {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ===== Page hero wrapper ===== */
+
+.shf-page-hero {
+    padding-top: 32px;
+    padding-bottom: 32px;
+}
+
+.shf-page-body {
+    padding-bottom: 80px;
+}
+
+.shf-page-content {
+    max-width: 820px;
+}
+
+/* ===== Single post/page ===== */
+
+.shf-single-body {
+    max-width: 760px;
+}
+
+.shf-single-body > * + * {
+    margin-top: 1em;
+}
+
+.shf-single-body h2,
+.shf-single-body h3 {
+    margin-top: 1.6em;
+}
+
+/* ===== Archive grid ===== */
+
+.shf-archive-grid {
+    margin-top: 32px;
+}
+
+/* ===== Pagination ===== */
+
+.pagination,
+.shf-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin: 48px 0 0;
+    flex-wrap: wrap;
+}
+
+.pagination .page-numbers,
+.shf-pagination .page-numbers {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 14px;
+    border: 1.5px solid var(--c-border);
+    border-radius: var(--radius-md);
+    font-weight: var(--fw-bold);
+    text-decoration: none;
+    background: var(--c-white);
+    color: var(--c-ink);
+    transition: background var(--dur-base) var(--ease),
+                color var(--dur-base) var(--ease);
+}
+
+.pagination .page-numbers:hover,
+.shf-pagination .page-numbers:hover {
+    background: var(--c-amber-soft);
+}
+
+.pagination .page-numbers.current,
+.shf-pagination .page-numbers.current {
+    background: var(--c-ink);
+    color: var(--c-amber);
+    border-color: var(--c-ink);
+}

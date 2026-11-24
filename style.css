@@ -1,0 +1,99 @@
+/*
+Theme Name:        Student Hope
+Theme URI:         https://studenthope.org
+Author:            Student Hope Foundation
+Author URI:        https://studenthope.org
+Description:       Custom dynamic WordPress theme for Student Hope Foundation — a non-profit supporting underprivileged school students in Bangladesh with education, scholarships and resources. Fully custom, bilingual (English / বাংলা), PortPos payment integration, sponsor dashboard and multi-step student registration.
+Version:           1.0.0
+Requires at least: 6.4
+Tested up to:      6.7
+Requires PHP:      8.1
+License:           GNU General Public License v2 or later
+License URI:       https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:       student-hope
+Domain Path:       /languages
+Tags:              custom-theme, bilingual, non-profit, education, charity
+*/
+
+/*
+ * This file exists primarily to declare the theme to WordPress.
+ * All actual styling is split across /assets/css/ and enqueued from
+ * inc/enqueue.php for maintainability and cache-busting.
+ *
+ * The block below is CRITICAL FALLBACK CSS. It loads even if the
+ * assets/css/* files fail, so the site is never unstyled.
+ */
+
+:root {
+    --c-bg:         #fff6e8;
+    --c-ink:        #2a1f3d;
+    --c-ink-dark:   #1c1430;
+    --c-amber:      #ffb703;
+    --c-amber-2:    #ffd166;
+    --c-amber-soft: #ffe9b8;
+    --c-rust:       #e4572e;
+    --c-rust-deep:  #d2431f;
+    --c-rust-soft:  #ffe0b2;
+    --c-mint:       #c9efe3;
+    --c-mint-deep:  #1f9d8a;
+    --c-lav:        #e6defa;
+    --c-lav-deep:   #5b3f8a;
+    --c-muted:      #7a6a8f;
+    --c-border:     rgba(42,31,61,.2);
+    --c-border-lt:  rgba(42,31,61,.1);
+    --font-body:    'Plus Jakarta Sans', 'Noto Sans Bengali', system-ui, sans-serif;
+    --font-display: 'Bricolage Grotesque', 'Noto Sans Bengali', system-ui, sans-serif;
+    --radius-card:  28px;
+    --radius-panel: 32px;
+    --radius-pill:  999px;
+    --shadow-card:  0 1px 2px rgba(42,31,61,.06), 0 12px 32px rgba(42,31,61,.10);
+    --shadow-btn:   0 6px 18px rgba(42,31,61,.2);
+}
+
+html {
+    background: var(--c-bg, #fff6e8);
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-body, 'Plus Jakarta Sans', sans-serif);
+    color: var(--c-ink, #2a1f3d);
+    background: var(--c-bg, #fff6e8);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.6;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+img, svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: var(--c-ink, #2a1f3d);
+    text-decoration: none;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-display, 'Bricolage Grotesque', sans-serif);
+    letter-spacing: -.01em;
+    line-height: 1.05;
+    margin: 0 0 .5em;
+    font-weight: 700;
+}
+
+/* WordPress admin bar offset for sticky headers */
+.admin-bar .shf-header {
+    top: 32px;
+}
+
+@media screen and (max-width: 782px) {
+    .admin-bar .shf-header {
+        top: 46px;
+    }
+}

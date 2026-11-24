@@ -1,0 +1,157 @@
+/**
+ * Print stylesheet — receipts, annual reports, thank-you pages.
+ *
+ * Loaded via <link media="print"> from inc/enqueue.php (add if not already).
+ *
+ * @package StudentHope
+ */
+
+@media print {
+
+    /* Hide non-content chrome. */
+    .dock,
+    .topnav,
+    .shf-lang-switcher,
+    .shf-footer,
+    footer,
+    .shf-header,
+    .btn,
+    .moresw,
+    .moreb,
+    .morep,
+    .pg > header {
+        display: none !important;
+    }
+
+    body,
+    .pg {
+        background: #fff !important;
+        color: #000 !important;
+        background-image: none !important;
+        padding-bottom: 0 !important;
+        font-size: 12pt;
+        line-height: 1.5;
+    }
+
+    .wrap {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    /* Links print with their URL. */
+    a[href]::after {
+        content: " (" attr(href) ")";
+        font-size: 10pt;
+        color: #555;
+        word-break: break-all;
+    }
+
+    /* But links that are buttons don't need URLs. */
+    a.btn[href]::after,
+    a[href^="#"]::after,
+    a[href^="javascript:"]::after {
+        content: "";
+    }
+
+    /* Headings — compact, no big shadows. */
+    h1 { font-size: 22pt; margin: 0 0 8pt; }
+    h2 { font-size: 18pt; margin: 12pt 0 6pt; }
+    h3 { font-size: 14pt; margin: 10pt 0 4pt; }
+    h4 { font-size: 12pt; margin: 8pt 0 4pt; }
+
+    /* Cards lose shadows and padding. */
+    .tile,
+    .pol,
+    .panel {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+        padding: 8pt !important;
+        margin-bottom: 10pt !important;
+        break-inside: avoid;
+    }
+
+    /* Table styling for receipts. */
+    table,
+    .shf-table {
+        width: 100% !important;
+        border-collapse: collapse;
+        font-size: 10pt;
+    }
+
+    table th,
+    table td {
+        border: 1px solid #999 !important;
+        padding: 4pt 6pt !important;
+        background: #fff !important;
+    }
+
+    table th {
+        background: #eee !important;
+    }
+
+    /* Images — max width fits page. */
+    img,
+    svg {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+
+    /* Page break control. */
+    section {
+        break-inside: avoid;
+    }
+
+    .shf-print-break {
+        page-break-before: always;
+    }
+
+    /* Receipt header block. */
+    .shf-receipt {
+        max-width: 100%;
+        padding: 16pt;
+        border: 2px solid #000;
+    }
+
+    .shf-receipt h1 {
+        font-size: 24pt;
+        text-align: center;
+        margin-bottom: 12pt;
+    }
+
+    .shf-receipt-meta {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8pt;
+        margin-bottom: 16pt;
+    }
+
+    .shf-receipt-amount {
+        font-size: 24pt;
+        font-weight: bold;
+        text-align: center;
+        margin: 16pt 0;
+        padding: 12pt;
+        border: 2px solid #000;
+    }
+
+    /* Dark bands print as light grey. */
+    .shf-dark-band,
+    section[style*="radial-gradient"] {
+        background: #f0f0f0 !important;
+        color: #000 !important;
+        padding: 12pt !important;
+    }
+
+    .shf-dark-band * {
+        color: #000 !important;
+    }
+
+    /* Amber highlight remains visible in print. */
+    .shf-em,
+    em {
+        background: #ffe9b8 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}

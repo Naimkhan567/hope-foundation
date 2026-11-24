@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Student portrait">
+  <title>Student portrait</title>
+  <rect width="400" height="300" fill="#e6defa"/>
+  <g transform="translate(200 300) scale(1.9)">
+    <ellipse cx="0" cy="-118" rx="38" ry="40" fill="#fff6e8"/>
+    <path d="M-45 0 L-40 -80 Q0 -104 40 -80 L45 0Z" fill="#fff6e8"/>
+    <path d="M-30 0 L-26 -82 Q0 -98 26 -82 L30 0Z" fill="#1f9d8a"/>
+    <rect x="-8" y="-100" width="16" height="16" fill="#a8734f"/>
+    <circle cx="0" cy="-126" r="27" fill="#a8734f"/>
+    <circle cx="-9" cy="-128" r="3" fill="#2a1f3d"/>
+    <circle cx="9" cy="-128" r="3" fill="#2a1f3d"/>
+    <path d="M-10 -115 Q0 -106 10 -115" stroke="#2a1f3d" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

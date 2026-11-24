@@ -1,0 +1,318 @@
+/**
+ * Navigation: top nav, bottom dock, language switcher, more-popover.
+ *
+ * @package StudentHope
+ */
+
+/* ===== Top nav — hidden on mobile ===== */
+
+.topnav {
+    display: none;
+}
+
+@media (min-width: 900px) {
+    .topnav {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+    }
+}
+
+.shf-nav-list {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.topnav a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 12px;
+    border-radius: var(--radius-md);
+    color: var(--c-ink);
+    font-weight: var(--fw-bold);
+    font-size: 14px;
+    text-decoration: none;
+    transition: background var(--dur-fast) var(--ease);
+}
+
+.topnav a:hover {
+    background: #ffecd2;
+}
+
+.topnav a[aria-current="page"] {
+    background: var(--c-ink);
+    color: var(--c-amber);
+}
+
+.topnav a.btn {
+    background: var(--c-amber);
+    color: var(--c-ink);
+}
+
+.topnav .shf-nav-donate {
+    min-height: 44px;
+    padding: 0 20px;
+    margin-left: 6px;
+}
+
+/* ===== Language switcher ===== */
+
+.shf-lang-switcher {
+    display: inline-flex;
+    border: 1.5px solid var(--c-ink-muted);
+    border-radius: var(--radius-pill);
+    background: var(--c-white);
+    box-shadow: var(--shadow-card);
+    overflow: hidden;
+    font-weight: var(--fw-bold);
+    font-size: 14px;
+}
+
+.lgbtn,
+.shf-lang-switcher a {
+    display: inline-flex;
+    align-items: center;
+    padding: 0 16px;
+    min-height: 44px;
+    text-decoration: none;
+    color: var(--c-ink);
+    font-weight: var(--fw-bold);
+    transition: background var(--dur-fast) var(--ease),
+                color var(--dur-fast) var(--ease);
+}
+
+.shf-lang-switcher a[aria-current="true"] {
+    background: var(--c-ink);
+    color: var(--c-amber);
+}
+
+.shf-lang-switcher a:hover {
+    background: var(--c-amber-soft);
+}
+
+.shf-lang-switcher a[aria-current="true"]:hover {
+    background: var(--c-ink);
+    color: var(--c-amber);
+}
+
+/* ===== Bottom dock ===== */
+
+.dock {
+    position: fixed;
+    left: 50%;
+    bottom: var(--dock-bottom);
+    transform: translateX(-50%);
+    z-index: var(--z-dock);
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+    padding: 8px 10px;
+    background: var(--c-bg-dark-2);
+    border-radius: var(--radius-panel);
+    box-shadow: var(--shadow-dock);
+    max-width: calc(100% - 16px);
+}
+
+.dock a {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    min-width: 64px;
+    min-height: var(--dock-h);
+    padding: 8px 8px 10px;
+    color: var(--c-white-soft);
+    font-size: 12px;
+    font-weight: var(--fw-bold);
+    text-decoration: none;
+    border-radius: var(--radius-lg);
+    transition: background var(--dur-fast) var(--ease);
+}
+
+.dock a:hover {
+    background: rgba(255, 246, 232, .08);
+}
+
+.dock a.on::after {
+    content: "";
+    position: absolute;
+    bottom: 3px;
+    width: 18px;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--c-amber);
+}
+
+.dock svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* ===== Dock — Donate gift button ===== */
+
+.dock a.gift {
+    background: var(--c-amber);
+    color: var(--c-ink);
+    min-width: 76px;
+    margin: -26px 6px 0;
+    padding: 12px 10px;
+    border: 3px solid var(--c-bg);
+    border-radius: var(--radius-xl);
+}
+
+.dock a.gift:hover {
+    background: var(--c-amber-2);
+}
+
+.dock a.gift svg {
+    stroke: var(--c-ink);
+}
+
+/* ===== Dock — "More" popover ===== */
+
+.moresw {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+    pointer-events: none;
+}
+
+.moreb {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    min-width: 64px;
+    min-height: var(--dock-h);
+    padding: 8px 8px 10px;
+    color: var(--c-white-soft);
+    font-size: 12px;
+    font-weight: var(--fw-bold);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    user-select: none;
+    transition: background var(--dur-fast) var(--ease);
+}
+
+.moreb:hover {
+    background: rgba(255, 246, 232, .08);
+}
+
+.moreb svg {
+    width: 22px;
+    height: 22px;
+    fill: currentColor;
+    stroke: currentColor;
+}
+
+.moreb.on::after {
+    content: "";
+    position: absolute;
+    bottom: 3px;
+    width: 18px;
+    height: 3px;
+    border-radius: 3px;
+    background: var(--c-amber);
+}
+
+.moresw:focus-visible + .moreb {
+    outline: 3px solid var(--c-amber);
+    outline-offset: 2px;
+}
+
+.morep {
+    display: none;
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + 10px);
+    background: var(--c-ink);
+    border-radius: var(--radius-2xl);
+    padding: 8px;
+    min-width: 200px;
+    box-shadow: var(--shadow-dock);
+    flex-direction: column;
+    gap: 2px;
+}
+
+.dock:has(.moresw:checked) .morep {
+    display: flex;
+}
+
+/* Close the popover when clicking elsewhere. */
+.morep a {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 44px;
+    padding: 0 14px;
+    width: 100%;
+    color: var(--c-white-soft);
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: var(--fw-bold);
+    text-decoration: none;
+    text-align: left;
+}
+
+.morep a:hover {
+    background: rgba(255, 246, 232, .10);
+}
+
+.morep a[aria-current="page"] {
+    background: var(--c-amber);
+    color: var(--c-ink);
+}
+
+/* ===== Mobile scaling ===== */
+
+@media (max-width: 860px) {
+    .dock a,
+    .moreb {
+        min-width: 46px;
+        padding: 8px 5px 10px;
+    }
+
+    .dock a.gift {
+        min-width: 60px;
+    }
+
+    .dock {
+        padding: 6px 8px;
+    }
+
+    .shf-lang-switcher {
+        font-size: 13px;
+    }
+
+    .shf-lang-switcher a,
+    .lgbtn {
+        padding: 0 12px;
+        min-height: 40px;
+    }
+}
+
+/* ===== Hide the dock on very large screens ===== */
+
+@media (min-width: 1400px) {
+    .dock {
+        display: none;
+    }
+
+    .pg {
+        padding-bottom: 0;
+    }
+}
